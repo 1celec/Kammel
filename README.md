@@ -1,5 +1,9 @@
 # كمّل · Kammel for Codex
 
+> **لو ما تبي قروشة، ادخل على كمّل مباشرة من هنا 👈** [**https://kammel.surge.sh**](https://kammel.surge.sh)
+>
+> No setup needed. [**Open Kammel in English →**](https://kammel.surge.sh/#en)
+
 [English guide](#english) · [MIT](LICENSE)
 
 اختر **العربية** أو **English** من أعلى الصفحة. يحتفظ المتصفح باختيارك إذا سمح بالتخزين المحلي. أضف `#ar` أو `#en` إلى رابط الموقع لمشاركة لغة محددة. زر التنزيل داخل الصفحة يوفّر حزمة السكربت ودليلها.
